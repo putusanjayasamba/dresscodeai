@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DressCode AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hero">
+      <div class="hero-content">
+        <h1>DressCode AI 🥼</h1>
+        <p>Ragu dengan dress code? Biarkan AI kami yang memastikan.</p>
+        <div class="controls">
+          <button id="start-webcam-button">Mulai Kamera</button>
+          <label for="upload-image-input" class="upload-button"
+            >Upload Gambar</label
+          >
+          <input
+            type="file"
+            id="upload-image-input"
+            accept="image/*"
+            style="display: none"
+          />
+        </div>
+      </div>
+    </div>
+
+    <main class="app-container" style="display: none">
+      <div id="status-message" class="status"></div>
+      <div id="webcam-container"></div>
+      <img id="uploaded-image" style="display: none" />
+      <div id="label-container"></div>
+      <p class="restart-note">
+        <strong>(Refresh halaman untuk memulai ulang)</strong>
+      </p>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
